@@ -1,4 +1,6 @@
 {
-  "ZENOX-A1B2-C3D4": {"active": true,  "expiry": "2026-12-31 23:59:59"},
-  "ZENOX-E5F6-G7H8": {"active": false, "expiry": "2026-12-31 23:59:59"}
+  "ZENOX-E5F6-G7H8": {
+    "active": false,
+    "expiry": "2026-12-31 23:59:59"
+  }
 }
